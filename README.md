@@ -30,5 +30,5 @@ I like **learning by building**: working with data, understanding how models wor
 ### 📫 Contact
 
 <!-- * **LinkedIn:** [@abdum](https://linkedin.com/in/abdum) -->
-* **X (Twitter):** [@abdurahmanxabdo](https://x.com/abdurahmanxabdo)
+* **Linkedin:** [@abdurahman-abdo](https://www.linkedin.com/in/abdurahman-abdo/)
 * **Email:** [abdurahman.m.abdo@gmail.com](mailto:abdurahman.m.abdo@gmail.com)
