@@ -1,13 +1,13 @@
 # Hi 👋, I'm Abdurahman  
 ***Python developer building ML skills through hands-on projects.***  
   
-I like **learning by building** — working with data, understanding how models work, testing ideas, figuring things out along the way, and the like.
+I like **learning by building**: working with data, understanding how models work, testing ideas, and figuring things out along the way.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages & Core:** Python (OOP, Data Structures)  
+**Languages & Core:** Python, TypeScript, C++  
 **ML & Data:** NumPy, Pandas, Matplotlib, Scikit-learn  
 **Tools:** Git, GitHub, Jupyter Notebooks  
 <!--
@@ -22,7 +22,7 @@ I like **learning by building** — working with data, understanding how models 
 
 ### 🎯 Current Focus
 
-* Implementing classical ML algorithms from scratch to master underlying math and logic.
+* Implementing classical ML algorithms from scratch to master the underlying math and logic.
 * Building end-to-end scripts with emphasis on proper validation and data handling.
 
 ---
