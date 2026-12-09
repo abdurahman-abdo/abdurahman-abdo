@@ -7,9 +7,9 @@ I like **learning by building**: working with data, understanding how models wor
 
 ### 🛠️ Tech Stack
 
-**Languages & Core:** Python, TypeScript, C++  
-**ML & Data:** NumPy, Pandas, Matplotlib, Scikit-learn  
-**Tools:** Git, GitHub, Jupyter Notebooks  
+**Languages & Core:** Python, C++
+**ML & Data:** NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch
+**Tools:** Git, GitHub, Jupyter Notebooks
 <!--
 ---
 
